@@ -1,0 +1,9 @@
+[package]
+name = "scienze-in-gioco"
+version = "0.1.0"
+edition = "2024"
+description = "Quiz di scienze sulla velocità e il movimento per la terza media"
+
+[dependencies]
+eframe = "0.38.0"
+rodio = { version = "0.23.0", default-features = false, features = ["playback", "wav"] }
